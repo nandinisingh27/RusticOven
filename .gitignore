@@ -1,0 +1,8 @@
+__pycache__/
+media/
+staticfiles/
+.env
+local_settings.py
+uv.lock
+.vscode/
+RusticOven/secrets.py

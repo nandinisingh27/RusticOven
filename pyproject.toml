@@ -1,0 +1,15 @@
+[project]
+name = "rusticoven-folder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2.4",
+    "django-cors-headers>=4.7.0",
+    "django-sslserver-v2>=1.0",
+    "djangorestframework>=3.16.0",
+    "drf-spectacular>=0.28.0",
+    "mysqlclient>=2.2.7",
+    "pillow>=11.3.0",
+]
